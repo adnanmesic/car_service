@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CarServ</title>
+  <!-- Global CSS -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    /* Simple route loading spinner */
+    #route-spinner {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, rgba(0,0,0,0) 0%, rgba(0,0,0,.3) 100%);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform .25s ease;
+      z-index: 9999;
+    }
+    #route-spinner.active { transform: scaleX(1); }
+  </style>
+</head>
+<body>
+  <div id="route-spinner"></div>
+  <div id="header"></div>
+  <main id="view"></main>
+  <div id="footer"></div>
+
+  <!-- Vendors (if any were copied under assets/lib or assets/js/vendors) -->
+  <script src="assets/js/vendors/jquery.min.js"></script>
+  <script src="assets/js/vendors/bootstrap.bundle.min.js"></script>
+
+  <!-- Template vendor lib copies -->
+  <script src="assets/lib/wow/wow.min.js"></script>
+  <script src="assets/lib/waypoints/waypoints.min.js"></script>
+  <script src="assets/lib/owlcarousel/owl.carousel.min.js"></script>
+
+  <!-- SPA router + app init -->
+  <script src="assets/js/router.js"></script>
+  <script src="assets/js/app.js"></script>
+
+  <!-- Keep original main.js if present, but it's better to migrate logic into app.js -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
